@@ -1,0 +1,11 @@
+{
+  "name": "serverless-chat-app",
+  "version": "1.0.0",
+  "description": "Real-time chat application using serverless architecture",
+  "main": "handler.js",
+  "dependencies": {
+    "@aws-sdk/client-apigatewaymanagementapi": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0"
+  }
+}
